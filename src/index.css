@@ -1,0 +1,78 @@
+
+:root {
+  --primary: #003050;
+  --secondary: #006078;
+  --teal: #00A0A0;
+  --green: #00B84A;
+
+  --light-bg: #F1FAF9;
+  --white: #FFFFFF;
+  --text: #243F4A;
+  --border: #D5EAE8;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--text);
+}
+
+button,
+.primary-btn {
+  background: var(--primary);
+  color: var(--white);
+}
+
+button:hover,
+.primary-btn:hover {
+  background: var(--teal);
+}
+
+.section-label {
+  color: var(--green);
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Desktop */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .container {
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}

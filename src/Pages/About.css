@@ -1,0 +1,776 @@
+
+/* =====================================
+   MAIN ABOUT PAGE
+===================================== */
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #243f4a;
+  font-family: Arial, sans-serif;
+}
+
+/* =====================================
+   ABOUT HERO
+===================================== */
+
+
+.about-hero {
+  min-height: 280px;
+  padding: 75px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #f1faf9 , #DDF3F0);
+  color: #243f4a;
+}
+
+.about-hero h1 {
+  margin: 0 0 15px;
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.about-hero p {
+  margin: 0;
+  color: #00a0a0;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   COMPANY INTRODUCTION
+===================================== */
+
+.about-intro {
+  max-width: 1200px;
+  margin: auto;
+  padding: 85px 30px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.about-intro-content h2 {
+  margin: 0 0 22px;
+  color: #003050;
+  font-size: 34px;
+  line-height: 1.3;
+}
+
+.about-intro-content p {
+  margin-bottom: 18px;
+  color: #526c75;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.about-contact-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 28px;
+  border-radius: 6px;
+  background: #00a060;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.about-contact-btn:hover {
+  background: #006078;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   HEARTBEAT LINE ANIMATION
+===================================== */
+
+.about-medical-icon {
+  width: 100%;
+  min-height: 280px;
+  padding: 30px;
+  border: 1px solid #d5eae8;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #f1faf9, #dff4f1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 48, 80, 0.08);
+}
+
+.heartbeat-line {
+  width: 100%;
+  max-width: 350px;
+  height: 120px;
+  overflow: visible;
+}
+
+.heartbeat-line path {
+  stroke-dasharray: 450;
+  stroke-dashoffset: 450;
+  animation: heartbeatDraw 2.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px rgba(0, 160, 160, 0.4));
+}
+
+@keyframes heartbeatDraw {
+  0% {
+    stroke-dashoffset: 450;
+  }
+
+  70% {
+    stroke-dashoffset: 0;
+  }
+
+  85% {
+    stroke-dashoffset: 0;
+  }
+
+  100% {
+    stroke-dashoffset: -450;
+  }
+}
+
+/* =====================================
+   MISSION AND VISION
+===================================== */
+
+.mission-vision {
+  padding: 75px 30px;
+  background: #f1faf9;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.about-card {
+  max-width: 520px;
+  width: 100%;
+  margin: auto;
+  padding: 40px 30px;
+  border: 1px solid #d5eae8;
+  border-radius: 14px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 7px 22px rgba(0, 48, 80, 0.06);
+  transition: 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-7px);
+  border-color: #00a0a0;
+  box-shadow: 0 12px 28px rgba(0, 96, 120, 0.12);
+}
+
+.about-card span {
+  width: 65px;
+  height: 65px;
+  margin: auto;
+  border-radius: 50%;
+  background: #e3f7f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+}
+
+.about-card h2 {
+  margin: 20px 0 12px;
+  color: #003050;
+  font-size: 25px;
+}
+
+.about-card p {
+  margin: 0;
+  color: #526c75;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.about-why {
+  padding: 85px 30px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.about-why > h2 {
+  margin: 0 0 15px;
+  color: #003050;
+  font-size: 35px;
+}
+
+.about-description {
+  max-width: 700px;
+  margin: 0 auto 45px;
+  color: #526c75;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-benefits {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.benefit {
+  padding: 30px 20px;
+  border: 1px solid #d5eae8;
+  border-radius: 12px;
+  background: #f8fcfb;
+  transition: 0.3s ease;
+}
+
+.benefit:hover {
+  transform: translateY(-7px);
+  background: #f1faf9;
+  border-color: #00a0a0;
+  box-shadow: 0 10px 25px rgba(0, 48, 80, 0.08);
+}
+
+.benefit span {
+  width: 65px;
+  height: 65px;
+  margin: auto;
+  border-radius: 50%;
+  background: #e1f5ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+}
+
+.benefit h3 {
+  margin: 18px 0 10px;
+  color: #003050;
+  font-size: 19px;
+}
+
+.benefit p {
+  margin: 0;
+  color: #526c75;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   FAQ SECTION
+===================================== */
+
+.about-faq {
+  padding: 85px 25px;
+  background: #f1faf9;
+}
+
+.faq-heading {
+  max-width: 750px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.faq-heading span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #00a060;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.faq-heading h2 {
+  margin: 0 0 15px;
+  color: #003050;
+  font-size: 34px;
+}
+
+.faq-heading p {
+  margin: 0;
+  color: #526c75;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.faq-container {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-item {
+  margin-bottom: 15px;
+  overflow: hidden;
+  border: 1px solid #d5eae8;
+  border-radius: 9px;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: #00a0a0;
+}
+
+.faq-active {
+  border-color: #00a0a0;
+  box-shadow: 0 5px 18px rgba(0, 96, 120, 0.08);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px 23px;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  color: #003050;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.faq-question:hover {
+  color: #008080;
+}
+
+.faq-question:focus-visible {
+  outline: 2px solid #00a0a0;
+  outline-offset: -3px;
+}
+
+.faq-icon {
+  min-width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e1f5ef;
+  color: #008060;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+.faq-active .faq-icon {
+  background: #003050;
+  color: #ffffff;
+}
+
+.faq-answer {
+  padding: 0 23px 20px;
+  border-top: 1px solid #e6f1ef;
+}
+
+.faq-answer p {
+  margin: 15px 0 0;
+  color: #526c75;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* FAQ HELP */
+
+.faq-help {
+  margin: 45px auto 0;
+  text-align: center;
+}
+
+.faq-help h3 {
+  margin-bottom: 10px;
+  color: #003050;
+  font-size: 23px;
+}
+
+.faq-help p {
+  margin-bottom: 20px;
+  color: #526c75;
+  font-size: 15px;
+}
+
+.faq-contact-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  background: #006078;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.faq-contact-btn:hover {
+  background: #00a060;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   BOTTOM CONTACT SECTION
+===================================== */
+
+.about-bottom {
+  padding: 75px 25px;
+  background: linear-gradient(135deg,#006078);
+  color: #ffffff;
+  text-align: center;
+}
+
+.about-bottom h2 {
+  margin: 0 0 15px;
+  font-size: 32px;
+}
+
+.about-bottom p {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: #d5f5f1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-bottom-btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 6px;
+  background: #00b84a;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.about-bottom-btn:hover {
+  background: #ffffff;
+  color: #003050;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 992px) {
+  .about-intro {
+    gap: 30px;
+    padding: 65px 25px;
+  }
+
+  .about-intro-content h2 {
+    font-size: 29px;
+  }
+
+  .about-benefits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mission-vision {
+    padding: 60px 25px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+  .about-hero {
+    min-height: 230px;
+    padding: 55px 18px;
+  }
+
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .about-hero p {
+    font-size: 15px;
+  }
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    padding: 55px 20px;
+    gap: 35px;
+  }
+
+  .about-intro-content h2 {
+    font-size: 27px;
+  }
+
+  .about-intro-content p {
+    font-size: 15px;
+  }
+
+  .about-medical-icon {
+    min-height: 220px;
+  }
+
+  .heartbeat-line {
+    height: 100px;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+    padding: 55px 20px;
+    gap: 20px;
+  }
+
+  .about-card {
+    padding: 30px 22px;
+  }
+
+  .about-why {
+    padding: 60px 20px;
+  }
+
+  .about-why > h2 {
+    font-size: 29px;
+  }
+
+  .about-description {
+    margin-bottom: 30px;
+  }
+
+  .about-benefits {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .benefit {
+    padding: 25px 13px;
+  }
+
+  .benefit h3 {
+    font-size: 17px;
+  }
+
+  .about-faq {
+    padding: 60px 18px;
+  }
+
+  .faq-heading h2 {
+    font-size: 28px;
+  }
+
+  .faq-question {
+    padding: 17px 15px;
+    font-size: 14px;
+  }
+
+  .faq-answer {
+    padding: 0 15px 17px;
+  }
+
+  .faq-answer p {
+    font-size: 14px;
+  }
+
+  .about-bottom {
+    padding: 60px 20px;
+  }
+
+  .about-bottom h2 {
+    font-size: 27px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 400px) {
+  .about-hero h1 {
+    font-size: 29px;
+  }
+
+  .about-intro-content h2 {
+    font-size: 24px;
+  }
+
+  .about-medical-icon {
+    min-height: 180px;
+    padding: 20px;
+  }
+
+  .heartbeat-line {
+    height: 85px;
+  }
+
+  .about-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-heading h2 {
+    font-size: 25px;
+  }
+
+  .about-bottom h2 {
+    font-size: 24px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeat-line path {
+    animation: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+
+  .about-page *,
+  .about-page *::before,
+  .about-page *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================
+   EXTRA ABOUT PAGE RESPONSIVENESS
+===================================== */
+
+.about-page {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-intro-content,
+.about-card,
+.benefit,
+.faq-item {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.about-medical-icon {
+  max-width: 100%;
+}
+
+.heartbeat-line {
+  max-width: 100%;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 768px) {
+  .about-intro {
+    width: 100%;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    max-width: 600px;
+  }
+
+  .about-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .faq-container {
+    width: 100%;
+  }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 480px) {
+  .about-hero {
+    padding: 45px 15px;
+  }
+
+  .about-hero h1 {
+    font-size: 29px;
+  }
+
+  .about-hero p {
+    font-size: 14px;
+  }
+
+  .about-intro {
+    padding: 45px 18px;
+  }
+
+  .about-intro-content h2 {
+    font-size: 24px;
+  }
+
+  .about-intro-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-contact-btn,
+  .faq-contact-btn,
+  .about-bottom-btn {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .about-why {
+    padding: 45px 18px;
+  }
+
+  .about-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .benefit {
+    width: 100%;
+  }
+
+  .faq-question {
+    align-items: flex-start;
+    font-size: 13px;
+  }
+
+  .faq-icon {
+    flex-shrink: 0;
+  }
+
+  .about-bottom {
+    padding: 45px 18px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 350px) {
+  .about-hero h1 {
+    font-size: 25px;
+  }
+
+  .about-intro-content h2,
+  .about-why > h2,
+  .faq-heading h2,
+  .about-bottom h2 {
+    font-size: 22px;
+  }
+
+  .about-card {
+    padding: 25px 16px;
+  }
+
+  .faq-question {
+    padding: 15px 12px;
+  }
+}
